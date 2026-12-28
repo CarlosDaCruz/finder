@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Finder">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json"><title>Finder</title>
+<link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="estilo.css"></head><body>
+<div id="mapa"></div>
+<header class="tarjeta">
+  <div id="flecha" hidden><svg viewBox="0 0 24 24"><path d="M12 2l7 19-7-5-7 5z"/></svg></div>
+  <div><b id="titulo">Mi finca</b><span id="detalle">Toque “Ver finca” para cargar su archivo .kml</span></div>
+  <button id="ayuda" aria-label="Ayuda">?</button>
+</header>
+<div id="aviso" class="tarjeta" hidden><span id="avisoTxt"></span><button id="aquiYa">Estoy ahí</button><button id="listo">Listo</button><button id="cancelar">Cancelar</button></div>
+<button id="encuentro" class="tarjeta" hidden>🏁 Ir al encuentro</button>
+<button id="todo" class="tarjeta">⛶ Ver finca</button>
+<nav class="tarjeta">
+  <button id="gps" class="principal"><i>🎯</i>Dónde estoy</button>
+  <button id="punto"><i>📍</i>Nuevo punto</button>
+  <button id="zona"><i>⬠</i>Dibujar zona</button>
+  <button id="lista"><i>☰</i>Mis lugares</button>
+</nav>
+<dialog id="dlg"></dialog>
+<input id="file" type="file" hidden>
+<script src="leaflet.js"></script><script src="finca.js"></script><script src="app.js"></script>
+</body></html>
